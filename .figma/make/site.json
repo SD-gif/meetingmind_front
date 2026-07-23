@@ -1,0 +1,10 @@
+{
+  "description": "Extract and generate printable pages from digital documents quickly and easily, streamlining content sharing and offline access for users.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
